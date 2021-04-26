@@ -36,3 +36,13 @@
 * tempo nas trocas de processos.
 
 ![](https://media.geeksforgeeks.org/wp-content/uploads/round-robin-1.jpg)
+
+
+
+## SJF
+* Shortest job first - algoritmo mais curto processamento da pilha exibindo como o primeiro processo da lista;
+* O algoritmo utiliza de todos os parâmetros dos outros programas escritos com diferença que o processo com menor processamento vai para 1 da fila;
+* Organiza os processos do menor para o maior;
+* Alto turnaround time ou starvation.
+
+![](https://meherchilakalapudi.files.wordpress.com/2011/12/39.jpg)
