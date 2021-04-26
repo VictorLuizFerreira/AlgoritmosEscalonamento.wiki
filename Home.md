@@ -12,3 +12,15 @@
 
 ![](https://imgs.developpaper.com/imgs/3974984258-5e8d4d494e996_articlex.png)
 
+
+
+## FCFS
+* Pega o primeiro processo, executa e joga no final da fila;
+* Similar ao Algoritmo FIFO(primeiro a ir ser executado/último a sair e ser executado) o FCFS prioriza o primeiro processo e seu encerramento, no algoritmo apresentado o Programa utiliza as funções, que são parâmetros de cada processo, compilando mostra todo o burst time e etc.
+* Tempo de chegada dos processos;
+* Tempo de espera alto e performance inferior comparada com outros algoritmos;
+* Somente quando finalizar um outro processo poderá ser executado.
+
+![](https://slidetodoc.com/presentation_image/b1e2ded0024223078b87c8d9f578a9a9/image-14.jpg)
+
+
