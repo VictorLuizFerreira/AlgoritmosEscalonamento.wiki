@@ -10,5 +10,5 @@
 * A cada processo terminado outro inicia independente colocando o processo de instância dinâmica e perto de atingir o limite(deadline) como prioridade;
 * O algoritmo simula poucos processos sendo executados pelo S.O., o relógio simula o clock de processamento, o burst time é quando o processo excede o limite da sua execução, após o programa ser executado o programa vai indicar o maior tempo(hiper período) e a taxa de menor deadline por processo.
 
-![](file:///C:/Users/PICHAU/Downloads/algoritmo/edf.png)
+![](https://imgs.developpaper.com/imgs/3974984258-5e8d4d494e996_articlex.png)
 
