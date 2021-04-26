@@ -1,6 +1,3 @@
-
- # Algoritmos de Escalonamento
-
 Responsável por decidir o momento em que cada processo será processado. Estabelecem a lógica de tal decisão e no momento de decidir qual escalonador será utilizado no sistema operacional, cabe avaliar o cenário que o sistema será utilizado.
 
 ## EDF
