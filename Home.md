@@ -21,6 +21,6 @@
 * Tempo de espera alto e performance inferior comparada com outros algoritmos;
 * Somente quando finalizar um outro processo poderá ser executado.
 
-![](https://slidetodoc.com/presentation_image/b1e2ded0024223078b87c8d9f578a9a9/image-14.jpg)
+![](https://1.bp.blogspot.com/-O5iRZuzEut4/U7ugjllgDhI/AAAAAAAAA7I/5arZwTG8kFA/s1600/FCFS.png)
 
 
