@@ -24,3 +24,15 @@
 ![](https://1.bp.blogspot.com/-O5iRZuzEut4/U7ugjllgDhI/AAAAAAAAA7I/5arZwTG8kFA/s1600/FCFS.png)
 
 
+
+## RR
+* Round-robin é um dos algoritmos empregados por escalonadores de processo de processamento, em computação. Como o termo é geralmente usado, fatias de tempo são atribuídas a cada processo em partes iguais e em ordem circular, manipulando todos os processos sem prioridade, utilizando todos os parâmetros utilizados;
+* Organize os processos por prioridade;
+* S.O.s de multitarefas;
+* CPU de forma justa;
+* Ordem em que os processos chegam na CPU e o quantum;
+* Quantum - tempo de cada processo na máquina;
+* Impede a formação de starvation;
+* tempo nas trocas de processos.
+
+![](https://media.geeksforgeeks.org/wp-content/uploads/round-robin-1.jpg)
