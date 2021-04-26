@@ -1,7 +1,9 @@
 
  # Algoritmos de Escalonamento
 
-## **EDF**
+Responsável por decidir o momento em que cada processo será processado. Estabelecem a lógica de tal decisão e no momento de decidir qual escalonador será utilizado no sistema operacional, cabe avaliar o cenário que o sistema será utilizado.
+
+## EDF
 * Algoritmo Earliest Deadline Schedule - Algoritmo de Escalonamento dinâmico;
 * Prioridade do processo baseado no "deadline";
 * Deadline - instante de tempo máximo em que um processo deve terminar sua execução para satisfazer os requisitos temporais;
