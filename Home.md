@@ -1,7 +1,7 @@
 
  # Algoritmos de Escalonamento
 
-## EDF
+## **EDF**
 * Algoritmo Earliest Deadline Schedule - Algoritmo de Escalonamento dinâmico;
 * Prioridade do processo baseado no "deadline";
 * Deadline - instante de tempo máximo em que um processo deve terminar sua execução para satisfazer os requisitos temporais;
